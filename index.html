@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Topal Company</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+color:#fff;
+font-family:Poppins,sans-serif;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:url("https://i.postimg.cc/8FRtYfYd/1mx-Ggd-R.png") center/cover no-repeat;
+filter:blur(6px) brightness(0.4);
+transform:scale(1.2);
+}
+
+.hero-overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:linear-gradient(to top,rgba(0,0,0,0.9),rgba(0,0,0,0.2));
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.fire{
+font-family:Orbitron;
+font-size:110px;
+letter-spacing:8px;
+color:#ffae00;
+text-shadow:
+0 0 10px #ff5e00,
+0 0 20px #ff5e00,
+0 0 40px #ff0000;
+animation:fire 1.5s infinite alternate;
+}
+
+@keyframes fire{
+
+0%{
+text-shadow:
+0 0 10px #ff5e00,
+0 0 20px #ff5e00,
+0 0 30px #ff0000;
+}
+
+50%{
+text-shadow:
+0 0 20px #ff7b00,
+0 0 40px #ff4500,
+0 0 60px #ff0000;
+}
+
+100%{
+text-shadow:
+0 0 10px #ff5e00,
+0 0 30px #ff0000,
+0 0 50px #ff0000;
+}
+
+}
+
+.subtitle{
+font-size:22px;
+margin-top:15px;
+color:#ddd;
+}
+
+/* ABOUT */
+
+section{
+padding:80px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+font-size:40px;
+text-align:center;
+margin-bottom:40px;
+font-family:Orbitron;
+}
+
+.about{
+background:#111;
+padding:40px;
+border-radius:10px;
+line-height:1.8;
+color:#ddd;
+}
+
+/* CEO */
+
+.ceo-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+}
+
+.ceo{
+background:#111;
+padding:30px;
+border-radius:10px;
+text-align:center;
+border:1px solid #333;
+transition:0.3s;
+}
+
+.ceo:hover{
+transform:translateY(-8px);
+border-color:#ff6a00;
+box-shadow:0 0 20px rgba(255,90,0,0.5);
+}
+
+.ceo-name{
+font-size:22px;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+color:#777;
+margin-top:60px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.fire{
+font-size:60px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<div class="fire">TOPAL</div>
+
+<div class="subtitle">Topal Company</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section>
+
+<h2>ABOUT</h2>
+
+<div class="about">
+
+<p>
+Topal Company
+</p>
+
+<p>
+История компании основана на давних событиях, когда она была маленькой семьей.
+Где семья, живущая в "San-Fierro", была основана в девяностых годах, а именно в конце 1988 года, когда штат стал свидетелем государственных переворотов и восстаний против правительства из-за экономических условий.
+</p>
+
+<p>
+Граждане всех городов "Los-Santos", "Las-Venturas", "San-Fierro" переживали трудные времена.
+Семья Топал участвовала в переговорах с гражданами, чтобы дать правительству возможность исправить ситуацию.
+</p>
+
+<p>
+Благодаря этим усилиям многие члены семьи добились успеха в политике и экономике, и имя семьи стало известно.
+</p>
+
+<p>
+Основание компании
+</p>
+
+<p>
+Семья была основана "Tim", который имел связи с высокопоставленными чиновниками.
+"Siko" управлял всей семьей при поддержке других членов.
+</p>
+
+<p>
+В то время состояние семьи оценивалось в 4 миллиарда долларов, и у нас было много роскошных автомобилей и дворцов.
+</p>
+
+<p>
+Но в 2002 году семья утратила свою популярность и большую часть богатства из-за проблем с террористической организацией.
+Это привело к покушению на главу семьи "Tim", что вызвало его паралич.
+</p>
+
+<p>
+Возрождение — 28/5/2020
+</p>
+
+<p>
+После потерь прошлого мы решили продолжить путь под руководством "Siko_Topal" при поддержке "James_Topal" и "Luis_Topal".
+Мы стали больше чем семья — мы стали крупной компанией.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CEO -->
+
+<section>
+
+<h2>CEO</h2>
+
+<div class="ceo-grid">
+
+<div class="ceo">
+<div class="ceo-name">Siko Topal</div>
+</div>
+
+<div class="ceo">
+<div class="ceo-name">Tim Topal</div>
+</div>
+
+<div class="ceo">
+<div class="ceo-name">James Topal</div>
+</div>
+
+<div class="ceo">
+<div class="ceo-name">Barry Topal</div>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+© Topal Company
+</footer>
+
+
+<script>
+
+/* تأثير توهج عشوائي للنار */
+
+setInterval(()=>{
+
+let fire=document.querySelector(".fire")
+
+let colors=[
+"#ff5e00",
+"#ff2a00",
+"#ff7300"
+]
+
+fire.style.color=colors[Math.floor(Math.random()*colors.length)]
+
+},300)
+
+</script>
+
+</body>
+</html>
